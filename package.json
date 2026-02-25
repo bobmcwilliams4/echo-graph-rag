@@ -1,0 +1,21 @@
+{
+  "name": "echo-graph-rag",
+  "version": "1.0.0",
+  "description": "GraphRAG Knowledge Graph + RAG across 674 ECHO engines and 30,626 doctrines",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create echo-graph-rag",
+    "db:migrate": "wrangler d1 execute echo-graph-rag --remote --file=schema.sql",
+    "db:migrate-local": "wrangler d1 execute echo-graph-rag --local --file=schema.sql"
+  },
+  "dependencies": {
+    "hono": "^4.7.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241230.0",
+    "typescript": "^5.7.0",
+    "wrangler": "^3.99.0"
+  }
+}

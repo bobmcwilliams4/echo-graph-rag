@@ -1,0 +1,30 @@
+name = "echo-graph-rag"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ENVIRONMENT = "production"
+ENGINE_RUNTIME_URL = "https://echo-engine-runtime.bmcii1976.workers.dev"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "echo-graph-rag"
+database_id = "21e2bff9-d95d-434a-bb33-f413b5ec0364"
+
+[[d1_databases]]
+binding = "DOCTRINES_DB"
+database_name = "echo-engine-doctrines"
+database_id = "5eb5f53e-67a6-49da-a2b2-1ec8819096c4"
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = "06210ad89e95487ea7ff93f521af2996"
+
+[[services]]
+binding = "ENGINE_RUNTIME"
+service = "echo-engine-runtime"
+
+[[services]]
+binding = "SHARED_BRAIN"
+service = "echo-shared-brain"
